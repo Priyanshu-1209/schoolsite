@@ -1,0 +1,64 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+
+<div class="row">
+
+    <div style="background:#fff3cd; border-left:6px solid #ff9800; padding:15px; border-radius:8px; margin-bottom:20px;">
+
+    <h5 class="fw-bold">📢 Important Notice</h5>
+
+    <p style="margin:0;">
+        This admission form is only for expressing interest in admission for your child.
+        Final admission will be completed only at the school premises after verification and formal process.
+    </p>
+
+</div>
+    <!-- LEFT SIDE FORM -->
+    <div class="col-md-7">
+
+        <div class="card shadow p-3">
+            <h3>Admission Form</h3>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <input class="form-control mb-2" name="name" placeholder="Student Name" required>
+
+                <input class="form-control mb-2" name="age" type="number" placeholder="Age" required>
+
+                <input class="form-control mb-2" name="class_name" placeholder="Class" required>
+
+                <input class="form-control mb-2" name="phone" placeholder="Phone Number" required>
+
+                <button class="btn btn-primary w-100">Submit Admission</button>
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE STATS -->
+    <div class="col-md-5">
+
+        <div class="card shadow p-3 text-center">
+
+            <h4>📊 Admission Stats</h4>
+
+            <hr>
+
+            <h2>{{ total_students }}</h2>
+            <p>Total Students</p>
+
+            <hr>
+
+            <h2>{{ this_year }}</h2>
+            <p>Admissions This Year</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

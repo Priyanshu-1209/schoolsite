@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #a8c3ed;
+}
+
+/* HEADER */
+header {
+    background: #36e0e9;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#logo {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.address {
+    font-size: 14px;
+    margin-top: -10px;
+    color: #dbeafe;
+}
+
+/* NAVBAR */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(27, 221, 228);   
+}
+
+/* SECTIONS */
+.section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input, textarea {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #1e3a8a;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3749a6;
+}
+
+/* FOOTER */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+    footer {
+        margin-top: 50px;
+    }
+
+    footer h5 {
+        font-weight: bold;
+    }
+
+    footer p {
+        margin: 2px;
+        font-size: 14px;
+    }

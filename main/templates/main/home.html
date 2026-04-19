@@ -1,0 +1,146 @@
+{% extends 'main/base.html' %}
+{% load static %}   
+{% block content %}
+<!-- <style>
+    body {
+        background-image: url("{% static 'main/images/bg.jpg' %}");
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+    }
+
+    .overlay-box {
+        background: rgba(255,255,255,0.9);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .hero {
+        background: rgba(0,0,0,0.6);
+        color: white;
+        padding: 60px 20px;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    .card {
+        border-radius: 10px;
+    }
+</style> -->
+
+
+
+<!-- IMAGE SLIDER -->
+<div id="schoolCarousel" class="carousel slide mb-4 shadow" data-bs-ride="carousel">
+
+  <div class="carousel-inner rounded">
+
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" class="d-block w-100" style="height:400px; object-fit:cover;">
+    </div>
+
+    
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" class="d-block w-100" style="height:400px; object-fit:cover;">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+<div class="overlay-box">
+<div class="container mt-4">
+
+    <div class="row">
+
+        <!-- LEFT SIDE (MISSION + PRINCIPAL) -->
+        <div class="col-md-8">
+
+            <!-- OUR MISSION -->
+            <div class="mb-4 p-3 bg-light rounded shadow-sm">
+
+                <h4 class="fw-bold">🎯 Our Mission</h4>
+
+                <p>
+                    Our mission is to provide quality education with discipline, values, and modern teaching methods.
+                    We aim to build confident, responsible, and skilled students who can contribute positively to society.
+                </p>
+
+            </div>
+
+            <div class="container mt-4 mb-4">
+
+    <div class="row align-items-center p-3 bg-light rounded shadow-sm">
+
+        <!-- PHOTO SIDE -->
+        <div class="col-md-3 text-center">
+
+            <img src="{% static 'main/images/principal.jpeg' %}"
+                 alt="Principal Photo"
+                 style="width: 160px; height: 160px; object-fit: cover; border-radius: 95px; ">
+
+            <h6 class="mt-2 fw-bold">Principal</h6>
+
+        </div>
+
+        <!-- MESSAGE SIDE -->
+        <div class="col-md-9">
+
+            <h4 class="fw-bold">👨‍🏫 Principal’s Message</h4>
+
+            <p>
+                Education is not just about academic excellence, but also about building character and discipline.
+                At T.N. Public School, we aim to provide a balanced education that shapes responsible and confident students.
+            </p>
+
+            <p>
+                We encourage our students to work hard, stay disciplined, and achieve success in every field of life.
+                Our teachers are committed to guiding every student towards a bright future.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+        <!-- RIGHT SIDE (NOTICES) -->
+        <!-- LATEST NOTICES -->
+<div class="col-md-4">
+    <div class="p-3 bg-white shadow rounded">
+
+    <h4 class="fw-bold text-danger">📢 Latest Notices</h4>
+
+    <hr>
+
+    <marquee direction="up" scrollamount="3" style="height:200px;">
+
+        {% for n in notices %}
+            <p>
+                <strong>{{ n.title }}</strong><br>
+                <small>{{ n.description }}</small>
+            </p>
+            <hr>
+        {% empty %}
+            <p>No notices available</p>
+        {% endfor %}
+
+    </marquee>
+</div>
+</div>
+
+    </div>
+
+</div>
+</div>
+{% endblock %}

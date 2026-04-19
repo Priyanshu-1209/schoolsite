@@ -1,0 +1,74 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+
+<div class="row">
+
+    <!-- LEFT SIDE FORM -->
+    <div class="col-md-7">
+
+        <div class="card shadow p-3">
+            <h3>Contact Form</h3>
+
+            <form method="POST" autocomplete="off">
+    {% csrf_token %}
+
+<input class="form-control mb-2"
+       name="name"
+       placeholder="Your Name"
+       autocomplete="off"
+       required>
+
+<input class="form-control mb-2"
+       name="email"
+       placeholder="Your Email"
+       autocomplete="off"
+       required>
+
+<input class="form-control mb-2"
+       name="mobile"
+       placeholder="Mobile Number"
+       autocomplete="off"
+       required>
+
+    <textarea class="form-control mb-2"
+              name="message"
+              placeholder="Your Message"
+              autocomplete="off"
+              rows="4"
+              required></textarea>
+
+    <button class="btn btn-primary w-100">
+        Send Message
+    </button>
+</form>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE MAP -->
+    <div class="col-md-5">
+
+        <div class="card shadow p-3 text-center">
+
+            <h4>📍 Our Location</h4>
+
+            <hr>
+            
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d732.4453680968826!2d84.3892026586405!3d26.115169229533137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3992f1f14ee3dfad%3A0x23b835fdc7ae75b9!2sT.N%20PUBLIC%20SCHOOL!5e1!3m2!1sen!2sin!4v1776591522908!5m2!1sen!2sin"
+                width="100%"
+                height="300"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
